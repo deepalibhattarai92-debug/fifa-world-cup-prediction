@@ -15,7 +15,7 @@ snapshots for documentation.
 
 ## 2026-12-08 — automated refresh
 
-*Generated 2026-12-08 01:37 UTC by `run_daily_update.py`.*
+*Generated 2026-12-08 23:20 UTC by `run_daily_update.py`.*
 
 **Archive:** [`archive/2026-12-08/`](../archive/2026-12-08/)
 
@@ -45,6 +45,7 @@ snapshots for documentation.
 | 1 | Spain | 100.0 |
 
 ---
+
 
 
 ## 2026-12-06 — automated refresh
